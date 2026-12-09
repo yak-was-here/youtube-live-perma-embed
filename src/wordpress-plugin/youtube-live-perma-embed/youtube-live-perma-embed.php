@@ -4,14 +4,14 @@
  * Description: Embed a channel's latest YouTube live stream.
  * Version: 1.0
  * Author: yak
- * Author URI: https://isaacyakl.com
+ * Author URI: https://www.yak-was-here.com
  * License: GPL3
  */
 
 $plugin_name = 'YouTube Live Perma Embed';
 $plugin_version = '1.0';
 $plugin_author = 'yak';
-$plugin_author_uri = 'https://isaacyakl.com';
+$plugin_author_uri = 'https://www.yak-was-here.com';
 $plugin_source_code_uri = 'https://github.com/isaacyakl/youtube-live-perma-embed';
 
 function youtube_live_perma_embed_shortcode($atts) {
